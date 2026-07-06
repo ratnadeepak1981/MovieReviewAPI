@@ -1,0 +1,40 @@
+## Core build outputs and artifacts
+[Bb]in/
+[Obj]/
+[Log]/
+[Log]s/
+
+## Visual Studio cache, configurations, and temporary directories
+.vs/
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+
+## Rider, Resharper, and JetBrains IDE configurations
+.idea/
+*.sln.DotSettings.user
+
+## Visual Studio Code configurations
+.vscode/
+!.vscode/extensions.json
+
+## NuGet packages directory
+**/[Pp]ackages/*
+!**/[Pp]ackages/repositories.config
+project.lock.json
+project.fragment.lock.json
+
+## Local configuration files (Contains secret credentials)
+appsettings.Development.json
+appsettings.Local.json
+*.secret.json
+.env
+
+## Entity Framework Core Migrations tool artifacts
+*.db-shm
+*.db-wal
+
+## OS generated files
+.DS_Store
+Thumbs.db
